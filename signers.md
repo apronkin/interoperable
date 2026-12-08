@@ -2,6 +2,7 @@
 
 - [AgentsORG](https://agents.org.in/): .yaml
 - [Anisota](https://anisota.net/): atproto
+- [any](https://any.org/): any-sync
 - [Cecil](https://cecil.app/): .md, .yaml
 - [Copilot for Obsidian](https://www.obsidiancopilot.com/): .md, acp
 - [Doto](https://github.com/trevortomesh/doto): .doto
